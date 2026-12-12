@@ -14,6 +14,12 @@ components/
 css/
 js/
 fonts/
+catalog/
+├── index.html
+├── catalog.css
+└── catalog.js
+scripts/
+└── build-index.mjs
 ```
 
 - `images/` — images and icons
@@ -25,6 +31,7 @@ fonts/
 - `css/` — stylesheets
 - `js/` — JavaScript files
 - `fonts/` — web fonts
+- `catalog/` and `scripts/` — source files used to generate the asset catalog site
 
 ## Public URLs
 
@@ -44,4 +51,4 @@ Use lowercase names with hyphens instead of spaces, such as `team-photo.jpg`. Ke
 
 ## Asset catalog
 
-The GitHub Actions workflow builds and deploys a searchable asset catalog to the root page. Image files include small previews, and every file has its public URL available to open or copy. The deployment also publishes `routes.json`, a JSON list of asset paths, types, preview support, and URLs. The catalog refreshes on pushes to `main` and can also be run manually from the Actions tab.
+The GitHub Actions workflow builds and deploys a searchable asset catalog to the root page. Image files include small previews, and every file has its public URL available to open or copy. The deployment also publishes a compact `routes.json` list of asset paths, types, preview support, and URLs. The catalog refreshes on pushes to `main` and can also be run manually from the Actions tab.

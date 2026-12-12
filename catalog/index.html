@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f9fb">
+  <meta name="description" content="Browse, preview, and copy public asset URLs.">
+  <title>Public Assets</title>
+  <link rel="stylesheet" href="/catalog.css">
+  <script src="/catalog.js" defer></script>
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="/" aria-label="Public Assets home"><span class="mark" aria-hidden="true">▦</span>Public Assets</a>
+    <span class="host">public-assets.shrepy.com</span>
+  </header>
+  <main>
+    <div class="heading"><div><h1>Asset library</h1><p>Find a file and copy its public URL.</p></div><span class="count" id="count">— assets</span></div>
+    <div class="filters">
+      <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search assets" aria-label="Search assets"></label>
+      <select id="folder" aria-label="Filter by folder"><option value="">All folders</option></select>
+    </div>
+    <p class="status" id="status" aria-live="polite">Loading assets…</p>
+    <section class="grid" id="grid" aria-label="Assets"></section>
+  </main>
+  <footer>Public files served from public-assets.shrepy.com</footer>
+</body>
+</html>
